@@ -1,0 +1,18 @@
+{
+ "name": "Fenster",
+ "short_name": "Fenster",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#6f101c",
+ "theme_color": "#6f101c",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
